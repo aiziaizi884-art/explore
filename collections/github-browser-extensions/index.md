@@ -13,7 +13,6 @@ items:
  - sindresorhus/notifier-for-github
  - OctoLinker/OctoLinker
  - ProLoser/Github-Omnibox
- - Justineo/github-hovercard
  - panzerdp/clipboardy
  - zenorocha/codecopy
  - kamranahmedse/githunt
